@@ -1,0 +1,50 @@
+.brands-section {
+  padding: 60px 0;
+  background-color: transparent;
+  text-align: center;
+  position: relative;
+  z-index: 5;
+}
+
+.brands-title {
+  color: #00d1ff; 
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+}
+
+.brands-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.brands-grid img {
+  height: 35px; 
+  opacity: 0.6; 
+  
+  filter: grayscale(100%); 
+  
+  transition: 0.3s ease;
+}
+
+.brands-grid img:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+}
+
+
+
+.brands-grid img:nth-child(1),
+.brands-grid img:nth-child(6) {
+  transform: translateY(15px);
+}
+
+.brands-grid img:nth-child(2),
+.brands-grid img:nth-child(5) {
+  transform: translateY(5px);
+}

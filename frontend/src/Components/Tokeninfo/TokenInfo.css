@@ -1,0 +1,85 @@
+.token-info-section {
+  padding: 100px 0;
+  background-color: #050505;
+}
+
+.token-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.token-card {
+  background: #0f0f0f;
+  border-radius: 20px;
+  padding: 40px;
+  width: 500px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.token-card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.stats-row, .cap-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.label {
+  font-size: 0.75rem;
+  color: #888;
+  margin-bottom: 5px;
+}
+
+.value { font-weight: 700; font-size: 1.1rem; }
+.value-blue { color: #00d1ff; font-weight: 700; }
+
+
+
+.progress-bar-container {
+  height: 6px;
+  background: #222;
+  border-radius: 10px;
+  position: relative;
+  margin: 20px 0;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #6a5af9, #d66efd);
+  border-radius: 10px;
+}
+
+
+
+.timer-display {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin: 20px 0;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.85rem;
+}
+
+.blue-text { color: #00d1ff; font-weight: bold; }
+
+.register-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(90deg, #4d3df7, #9e4dfa);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(77, 61, 247, 0.4);
+}

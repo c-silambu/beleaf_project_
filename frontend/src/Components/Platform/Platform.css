@@ -1,0 +1,85 @@
+.platform-section {
+  background-color: #000;
+  color: #fff;
+  padding: 100px 50px;
+ 
+  border-right: 4px solid #00d1ff; 
+}
+
+.platform-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.platform-left, .faq-right {
+  flex: 1;
+}
+
+.platform-title {
+  font-size: 3.2rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 30px;
+}
+
+.platform-desc {
+  color: #888;
+  margin-bottom: 50px;
+}
+
+.device-grid {
+  display: flex;
+  gap: 15px;
+}
+
+.icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.platform-device-img {
+  width: 85px; 
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.platform-device-img:hover {
+  transform: translateY(-5px);
+}
+
+
+.faq-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 20px 0;
+  cursor: pointer;
+}
+
+.faq-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.toggle-icon-img {
+  width: 40px; 
+  height: 40px;
+  object-fit: contain;
+}
+
+.faq-header h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.faq-body {
+  padding: 15px 0 10px 60px;
+  color: #888;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}

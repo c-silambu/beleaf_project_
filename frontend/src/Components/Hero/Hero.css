@@ -1,0 +1,146 @@
+.hero {
+  min-height: 100vh;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding-top: 80px; 
+}
+
+.hero-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0 40px;
+  z-index: 2;
+}
+
+.sub-title {
+  color: #fff;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+}
+
+.sub-title .arrow {
+  color: #4d3df7;
+  margin-right: 12px;
+  font-size: 0.7rem;
+}
+
+.main-title {
+  color: #fff;
+  font-size: 5.5rem;
+  line-height: 1.05;
+  font-weight: 700;
+  margin-bottom: 45px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.btn-purple {
+  background: #4d3df7;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.btn-glass {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 16px 32px;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.hero-visual img {
+  width: 500px;
+}
+
+.float-anim {
+  animation: floating 5s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-25px); }
+}
+
+.hero-wave {
+  
+  
+  background-color: #000; 
+  
+  background-image: url('../../assets/BG_Image.png'); 
+  
+  background-repeat: no-repeat;
+  background-size: cover; 
+  
+  background-position: center;
+}
+.hero {
+ 
+  
+  background-color: #000; 
+  
+  background-image: url('../../assets/BG_Image.png'); 
+  
+  background-repeat: no-repeat;
+  background-size: cover; 
+  
+  background-position: center;
+}
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background-color: #000;
+
+  
+  background-image: url('../../assets/BG_img.png');
+  background-attachment: scroll; 
+  
+  background-size: cover;
+  background-position: center;
+  overflow: visible; 
+}
+
+
+
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 85%; 
+  left: 50%;
+  transform: translateX(-50%);
+  width: 160%;
+  height: 800px;
+  background: radial-gradient(
+    ellipse at center, 
+    rgba(255, 255, 255, 0.06) 0%, 
+    transparent 70%
+  );
+  border-radius: 50%;
+  z-index: 1;
+  pointer-events: none;
+}

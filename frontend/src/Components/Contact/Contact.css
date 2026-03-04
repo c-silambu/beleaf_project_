@@ -1,0 +1,183 @@
+
+
+.contact-wrapper {
+  position: relative;
+  min-height: 100vh;
+
+  width: 90%;              
+  
+  margin: 40px auto;       
+  
+  border-radius: 30px;     
+  
+
+  padding: 100px 20px;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, #5e4dfa 0%, #1a0f4d 100%);
+}
+
+
+
+.contact-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+
+
+.floating-obj {
+  position: absolute;
+  width: 260px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.obj-left {
+  top: 40px;
+  left: -60px;
+}
+
+.obj-right {
+  bottom: 40px;
+  right: -60px;
+}
+
+
+
+.contact-purple-card {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  max-width: 850px;
+  text-align: center;
+}
+
+
+
+.tag-flex-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.purple-arrow {
+  color: #ffffff;
+  font-size: 0.8rem;
+}
+
+.sub-tag {
+  letter-spacing: 2px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #d6d6ff;
+}
+
+
+.contact-heading {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 50px;
+  color: #ffffff;
+}
+
+
+
+.contact-form-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.input-flex-row {
+  display: flex;
+  gap: 25px;
+}
+
+.field-group {
+  flex: 1;
+  text-align: left;
+}
+
+.field-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #ffffff;
+  display: block;
+}
+
+.field-group input,
+.field-group textarea {
+  width: 90%;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 14px;
+  padding: 18px 25px;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.field-group textarea {
+  height: 150px;
+  resize: none;
+}
+
+.field-group input:focus,
+.field-group textarea:focus {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+
+
+.submit-action {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+}
+
+.neon-submit-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 16px 50px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.neon-submit-btn:hover {
+  transform: translateY(-3px);
+  background: #111;
+}
+
+
+
+@media (max-width: 768px) {
+  .floating-obj {
+    display: none;
+  }
+
+  .input-flex-row {
+    flex-direction: column;
+  }
+
+  .contact-heading {
+    font-size: 2.2rem;
+  }
+
+  .contact-wrapper {
+    width: 95%;
+    margin: 20px auto;
+  }
+}

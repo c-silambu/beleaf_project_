@@ -1,0 +1,66 @@
+.advisors-section {
+  position: relative;
+  background-color: #000;
+  padding: 100px 0;
+  color: #fff;
+  overflow: hidden;
+  text-align: center;
+ 
+  background-image: url('../../assets/BG_img.png'); 
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% auto; 
+}
+
+
+.black-oval-glow {
+  display: none;
+}
+
+.container { 
+  position: relative; 
+  z-index: 5; 
+}
+
+.sub-tag {
+   color: #4d3df7; 
+   letter-spacing: 2px;
+    font-size: 0.8rem;
+     margin-bottom: 15px; }
+
+.section-title { font-size: 3.5rem; font-weight: 700; margin-bottom: 60px; }
+
+.advisors-grid { display: flex; gap: 30px; justify-content: center; margin-bottom: 80px; }
+
+.advisor-card { flex: 1; max-width: 380px; text-align: left; }
+
+.profile-photo { width: 100%; border-radius: 24px; margin-bottom: 20px; }
+
+.role { color: #888; font-size: 0.75rem; letter-spacing: 1px; }
+
+.name-social-row { display: flex; justify-content: space-between; align-items: center; }
+
+.social-links { display: flex; gap: 10px; }
+
+.social-img { width: 20px; height: 20px; cursor: pointer; }
+
+/* Ticker Styling */
+.ticker-wrapper { display: flex; flex-direction: column; gap: 15px; }
+
+.ticker-row { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+
+.ticker-item {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 10px 18px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.coin-circle { width: 26px; height: 26px; border-radius: 50%; }
+
+.red { color: #ff4d4d; }
+.cyan { color: #00d1ff; }
